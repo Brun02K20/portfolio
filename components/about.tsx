@@ -122,7 +122,7 @@ export default function About() {
           <div className="absolute inset-[calc(1.5rem+4px)] rounded-full bg-[#0a0a1a]" />
           <div className="absolute inset-[calc(1.5rem+10px)] overflow-hidden rounded-full">
             <Image
-              src="/assets/profile.jpeg"
+              src="/assets/profile.jpg"
               alt="Bruno Virinni"
               fill
               priority

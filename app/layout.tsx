@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://brunovirinni.vercel.app/assets/profile.jpeg',
-        width: 800,
-        height: 800,
+        url: 'https://brunovirinni.vercel.app/assets/profile.jpg',
+        width: 400,
+        height: 400,
         alt: 'Bruno Virinni Portfolio Screenshot',
       },
     ],
