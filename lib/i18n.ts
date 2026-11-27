@@ -50,6 +50,19 @@ const resources = {
           secondary: "Contact me",
         },
         items: {
+          uami: {
+            period: "04.2026 - present",
+            position: "Sr. AI FullStack Engineer",
+            company: "UAMI",
+            points: [
+              "USD 100 reduction in AWS service costs.",
+              "AI tooling, MCP and RAG, plus custom agents built on the ChatGPT and Claude Code APIs.",
+              "Silent captcha to stop bot attacks.",
+              "Several AI-based applications, among them a virtual try-on, an AI recruiting app (ReclutIA) https://uami.ai/rrhh/seleccion-ia-v2/ and an AI-first CRM.",
+              "CI/CD pipelines and practices for automated deployment.",
+              "Automated security audits of production systems with ZAP.",
+            ],
+          },
           cw: {
             period: "08.2024 - present",
             position: "Sr. FullStack Developer; Team Leader & CoFounder",
@@ -57,8 +70,9 @@ const resources = {
             points: [
               "Digital solutions for businesses: commercial websites, management systems, and payment gateways.",
               "Requirements gathering, scope definition, and project estimation in direct contact with clients.",
+              "AI tooling, MCP and RAG, plus custom agents built on the ChatGPT and Claude Code APIs.",
+              "Building several SaaS products with an AI core.",
             ],
-            linkLabel: "Learn more at",
           },
           engSsr: {
             period: "06.2024 - 01.2026",
@@ -109,6 +123,15 @@ const resources = {
         backend: "Backend",
         github: "Github",
         items: {
+          aureosTitle: "Aureos - Appointment SaaS with AI",
+          aureosDesc:
+            "Multitenant SaaS for appointment scheduling. Each business runs its agenda, branches, professionals and services from its own subdomain, takes deposits through Mercado Pago, and gets an AI assistant that answers by text or voice and operates on the calendar through backend tools.",
+          serenaTitle: "Serena - Selling inside WhatsApp",
+          serenaDesc:
+            "Multitenant SaaS where each shop builds its own WhatsApp Flows and sells inside the chat: the customer opens a native WhatsApp form with the real catalog, fills a cart and pays with Mercado Pago, without installing anything. Includes a visual flow builder, catalog with stock control and a conversation inbox.",
+          yunioTitle: "Yunio - Real Estate SaaS",
+          yunioDesc:
+            "Multitenant SaaS for real-estate agencies: each one manages its portfolio from a panel and publishes its own site under its subdomain, with search, filters, an interactive map and direct WhatsApp contact for each property.",
           doctorfyTitle: "DoctorFY - Medical Platform",
           doctorfyDesc:
             "Medical appointment information system within 72 hours. More than 200 users on launch day. Featuring appointment scheduling, patient dashboard, waiting room system, and consultation management for healthcare professionals. Work done for ENGTRADE.",
@@ -118,9 +141,6 @@ const resources = {
           kokusTitle: "Kokus - Guest Experience App",
           kokusDesc:
             "Guest experience application for hostels, offering personalized recommendations, local insights, and activities. Enhances guest satisfaction and engagement.",
-          coffeeTitle: "Coffee To Go - Restaurant Website",
-          coffeeDesc:
-            "Modern coffee shop website with online ordering system, menu display, location services, and social media integration. Features clean design and mobile-responsive layout. Work done for ARRE.",
           cardelliDesc:
             "Modern tire shop website with online ordering system, menu display, location services, and social media integration. Features clean design and mobile-responsive layout. Work done for Cardelli.",
           mclDesc:
@@ -265,6 +285,19 @@ const resources = {
           secondary: "Contactame",
         },
         items: {
+          uami: {
+            period: "04.2026 - actualidad",
+            position: "Sr. AI FullStack Engineer",
+            company: "UAMI",
+            points: [
+              "Reducción de costos en 100 USD en servicios de AWS.",
+              "Uso de AI tooling, MCP y RAG, y creación de agentes customizados usando las APIs de ChatGPT y Claude Code.",
+              "Implementación de captcha silencioso para evitar ataques de bots.",
+              "Implementación de múltiples aplicaciones basadas en inteligencia artificial, entre ellas un probador virtual (TRY-ON), una aplicación de recursos humanos con IA (ReclutIA) https://uami.ai/rrhh/seleccion-ia-v2/ y un CRM AI-First.",
+              "Implementación de pipelines y prácticas CI/CD para despliegue automatizado.",
+              "Auditorías automatizadas de seguridad de sistemas productivos mediante ZAP.",
+            ],
+          },
           cw: {
             period: "08.2024 - actualidad",
             position: "Sr. Desarrollador FullStack; Team Leader y CoFounder",
@@ -272,8 +305,9 @@ const resources = {
             points: [
               "Soluciones digitales para empresas: sitios comerciales, sistemas de gestión y pasarelas de pago.",
               "Relevamiento de requerimientos, definición de alcance y estimación de proyectos en contacto directo con clientes.",
+              "Uso de AI tooling, MCP y RAG, y creación de agentes customizados usando las APIs de ChatGPT y Claude Code.",
+              "Elaboración de múltiples productos SaaS con AI core.",
             ],
-            linkLabel: "Conocé más en",
           },
           engSsr: {
             period: "06.2024 - 01.2026",
@@ -324,6 +358,15 @@ const resources = {
         backend: "Backend",
         github: "Github",
         items: {
+          aureosTitle: "Aureos - SaaS de Turnos con IA",
+          aureosDesc:
+            "SaaS multitenant de gestión de turnos. Cada negocio opera su agenda, sucursales, profesionales y servicios desde su propio subdominio, cobra señas con Mercado Pago y cuenta con un asistente de IA que responde por texto o voz y opera sobre la agenda mediante tools del backend.",
+          serenaTitle: "Serena - Vender dentro de WhatsApp",
+          serenaDesc:
+            "SaaS multitenant donde cada comercio arma sus propios WhatsApp Flows y vende dentro del chat: el cliente abre un formulario nativo de WhatsApp con el catálogo real, arma el carrito y paga con Mercado Pago, sin instalar ninguna aplicación. Incluye editor visual de flujos, catálogo con control de stock y bandeja de conversaciones.",
+          yunioTitle: "Yunio - SaaS Inmobiliario",
+          yunioDesc:
+            "SaaS multitenant para inmobiliarias: cada una administra su cartera desde un panel y publica su propio sitio bajo su subdominio, con buscador, filtros, mapa interactivo y contacto directo por WhatsApp en cada propiedad.",
           doctorfyTitle: "DoctorFY - Plataforma Médica",
           doctorfyDesc:
             "Sistema de gestión de turnos médicos en 72 horas. Más de 200 usuarios el día del lanzamiento. Incluye agenda de turnos, panel del paciente, sala de espera y gestión de consultas para profesionales de la salud. Trabajo realizado para ENGTRADE.",
@@ -333,9 +376,6 @@ const resources = {
           kokusTitle: "Kokus - App de Experiencia para Huéspedes",
           kokusDesc:
             "Aplicación de experiencia para huéspedes de hostels, con recomendaciones personalizadas, información local y actividades. Mejora la satisfacción y el engagement de los huéspedes.",
-          coffeeTitle: "Coffee To Go - Sitio Web Gastronómico",
-          coffeeDesc:
-            "Sitio web moderno para cafetería con sistema de pedidos online, visualización de menú, ubicación e integración con redes sociales. Diseño limpio y responsive. Trabajo realizado para ARRE.",
           cardelliDesc:
             "Sitio web moderno para gomería con sistema de pedidos online, visualización de catálogo, ubicación e integración con redes sociales. Diseño limpio y responsive. Trabajo realizado para Cardelli.",
           mclDesc:

@@ -9,17 +9,32 @@ import Reveal from "@/components/reveal";
 import CtaBanner from "@/components/cta-banner";
 import { Cta, ContactCta, DownloadCvCta } from "@/components/cta-buttons";
 
-const projects = [
+type Project = {
+  titleKey: string;
+  descriptionKey: string;
+  image: string;
+  technologies: string[];
+  liveUrl?: string;
+  /** Commercial products have no public repository, so both are optional. */
+  githubUrl?: string;
+  githubUrl2?: string;
+};
+
+const projects: Project[] = [
   {
-    titleKey: "projects.items.doctorfyTitle",
-    descriptionKey: "projects.items.doctorfyDesc",
-    image: "/images/doctor-ty.png",
-    technologies: ["React.js", "React Native", "Express", "Node.js", "MySQL", "Sequelize", "Materialize CSS", "JWT", "Payway API", "WAAPI", "Email Integration"],
-    liveUrl: "https://doctorfy.com.ar/",
-    githubUrl: "https://github.com/Brun02K20/plataforma_medica_frontend",
-    githubUrl2: "https://github.com/Brun02K20/plataforma_medica_backend"
+    titleKey: "projects.items.aureosTitle",
+    descriptionKey: "projects.items.aureosDesc",
+    image: "/images/aureos.jpg",
+    technologies: ["React", "TypeScript", "NestJS", "TypeORM", "MySQL", "Astro", "Tailwind CSS", "Docker", "Mercado Pago API", "OpenAI API", "Socket.io", "JWT", "nginx", "PWA"],
+    liveUrl: "https://aureos.com.ar",
   },
-  
+  {
+    titleKey: "projects.items.serenaTitle",
+    descriptionKey: "projects.items.serenaDesc",
+    image: "/images/serena.jpg",
+    technologies: ["React", "TypeScript", "NestJS", "TypeORM", "MySQL", "React Flow", "Tailwind CSS", "shadcn/ui", "WhatsApp Cloud API", "Meta Flows", "Mercado Pago API", "OpenAI API", "Socket.io", "Docker"],
+    liveUrl: "https://appserena.com.ar",
+  },
   {
     titleKey: "projects.items.flexTitle",
     descriptionKey: "projects.items.flexDesc",
@@ -39,6 +54,13 @@ const projects = [
     githubUrl2: "https://github.com/alveardevs/kokus-back",
   },
   {
+    titleKey: "projects.items.yunioTitle",
+    descriptionKey: "projects.items.yunioDesc",
+    image: "/images/yunio.jpg",
+    technologies: ["React", "TypeScript", "NestJS", "TypeORM", "MySQL", "MapLibre GL", "Protomaps", "Astro", "Tailwind CSS", "Recharts", "Socket.io", "Docker", "nginx"],
+    liveUrl: "https://yunio.com.ar",
+  },
+  {
     titleKey: "projects.items.workflowTitle",
     descriptionKey: "projects.items.workflowDesc",
     image: "/images/workflow.png",
@@ -54,6 +76,34 @@ const projects = [
     liveUrl: "https://tribaltrend.com.ar",
     githubUrl: "https://github.com/Brun02K20/tribal_front",
   },
+  {
+    titleKey: "projects.items.mclTitle",
+    descriptionKey: "projects.items.mclDesc",
+    image: "/images/mcl.png",
+    technologies: ["HTML", "CSS", "Bootstrap", "JavaScript", "Node.js", "Express.js", "MySQL", "Sequelize", "JWT"],
+    liveUrl: "https://mcl-automotores.vercel.app",
+    githubUrl: "https://github.com/MaximoRonco/mcl_frontend",
+    githubUrl2: "https://github.com/Brun02K20/mcl_backend"
+  },
+  {
+    titleKey: "projects.items.currencyTitle",
+    descriptionKey: "projects.items.currencyDesc",
+    image: "/images/currency-app.png",
+    technologies: ["React Native", "Expo", "Chart.js", "DolarAPI", "Tailwind CSS"],
+    liveUrl: "#",
+    githubUrl: "https://github.com/Brun02K20/app_cotiz_dolar",
+  },
+  {
+    titleKey: "projects.items.doctorfyTitle",
+    descriptionKey: "projects.items.doctorfyDesc",
+    image: "/images/doctor-ty.png",
+    technologies: ["React.js", "React Native", "Express", "Node.js", "MySQL", "Sequelize", "Materialize CSS", "JWT", "Payway API", "WAAPI", "Email Integration"],
+    liveUrl: "https://doctorfy.com.ar/",
+    githubUrl: "https://github.com/Brun02K20/plataforma_medica_frontend",
+    githubUrl2: "https://github.com/Brun02K20/plataforma_medica_backend"
+  },
+
+  // Proyectos archivados: se mantienen comentados, no borrados.
   // {
   //   title: "Language Translator",
   //   description:
@@ -72,15 +122,6 @@ const projects = [
   //   liveUrl: "https://brun02k20tetris.vercel.app",
   //   githubUrl: "https://github.com/Brun02K20/tetris",
   // },
-  {
-    titleKey: "projects.items.coffeeTitle",
-    descriptionKey: "projects.items.coffeeDesc",
-    image: "/images/coffee-website.png",
-    technologies: ["HTML", "CSS", "Bootstrap", "JavaScript", "Node.js", "Express.js", "MySQL", "Sequelize", "JWT"],
-    liveUrl: "https://arremiami.vercel.app/index.html",
-    githubUrl: "https://github.com/Brun02K20/arre-cafe-frontend",
-    githubUrl2: "https://github.com/Brun02K20/arre_backend"
-  },
   // {
   //   titleKey: "projects.items.cardelliTitle",
   //   descriptionKey: "projects.items.cardelliDesc",
@@ -90,15 +131,6 @@ const projects = [
   //   githubUrl: "https://github.com/MaximoRonco/cardelli_frontend",
   //   githubUrl2: "https://github.com/Brun02K20/cardelli_backend"
   // },
-  {
-    titleKey: "projects.items.mclTitle",
-    descriptionKey: "projects.items.mclDesc",
-    image: "/images/mcl.png",
-    technologies: ["HTML", "CSS", "Bootstrap", "JavaScript", "Node.js", "Express.js", "MySQL", "Sequelize", "JWT"],
-    liveUrl: "https://mcl-automotores.vercel.app",
-    githubUrl: "https://github.com/MaximoRonco/mcl_frontend",
-    githubUrl2: "https://github.com/Brun02K20/mcl_backend"
-  },
   // {
   //   titleKey: "projects.items.alvarezTitle",
   //   descriptionKey: "projects.items.alvarezDesc",
@@ -116,14 +148,6 @@ const projects = [
   //   liveUrl: "https://que-curso-juanliendo-brunovir.vercel.app",
   //   githubUrl: "https://github.com/juan-lien-do/que-curso",
   // },
-  {
-    titleKey: "projects.items.currencyTitle",
-    descriptionKey: "projects.items.currencyDesc",
-    image: "/images/currency-app.png",
-    technologies: ["React Native", "Expo", "Chart.js", "DolarAPI", "Tailwind CSS"],
-    liveUrl: "#",
-    githubUrl: "https://github.com/Brun02K20/app_cotiz_dolar",
-  },
   // {
   //   title: "Task Management App",
   //   description:
@@ -133,7 +157,6 @@ const projects = [
   //   liveUrl: "https://brun02k20.github.io/todo_machine",
   //   githubUrl: "https://github.com/Brun02K20/app_cotiz_dolar",
   // },
-  
 ];
 
 export default function Projects() {
@@ -208,10 +231,12 @@ export default function Projects() {
                           {t("projects.liveSite")}
                         </Cta>
                       )}
-                      <Cta size="sm" variant="secondary" href={project.githubUrl} external>
-                        <Github />
-                        {project.githubUrl2 ? t("projects.frontend") : t("projects.github")}
-                      </Cta>
+                      {project.githubUrl && (
+                        <Cta size="sm" variant="secondary" href={project.githubUrl} external>
+                          <Github />
+                          {project.githubUrl2 ? t("projects.frontend") : t("projects.github")}
+                        </Cta>
+                      )}
                       {project.githubUrl2 && (
                         <Cta size="sm" variant="secondary" href={project.githubUrl2} external>
                           <Github />
